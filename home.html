@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasty Corner - Home</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: gold;
+      color: black;
+      text-align: center;
+    }
+    .button {
+      position: fixed;
+      top: 20px;
+      right: 20px;
+      display: flex;
+      gap: 10px;
+      z-index: 1000;
+    }
+
+    .button1 {
+      background-color: brown;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    .button1:hover {
+      background-color: red;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 80px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero1 {
+      color: brown;
+      font-size: 48px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .hero2 {
+      color:grey;
+      font-size: 18px;
+      max-width: 600px;
+      margin: 0 auto 50px;
+    }
+
+    .food-img {
+      position: absolute;
+      width: 150px;
+    }
+
+    .burger { top: 100px;
+       left: 200px; 
+       transform: rotateX('0deg');
+       }
+    .pizza { bottom: 0px;
+       right: 200px;
+        transform: rotateX('5deg');
+       }
+    .momo { top: 40px;
+       right: 200px; 
+       transform: rotateX('0deg');
+       }
+
+    .stats {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: white;
+      padding: 30px 0;
+      border-top: 1px solid wheat;
+    }
+
+    .main {
+      width: 200px;
+      margin: 10px;
+      text-align: center;
+    }
+
+    .main1 { color: brown; margin-bottom: 5px; }
+    .stats1 { color: gray; }
+
+    .demo {
+      display: grid;
+      grid-template-columns: auto auto auto auto;
+      gap: 20px;
+      align-items: center;
+      padding: 40px 80px;
+    }
+
+    .one {
+      background-color: white;
+      border-radius: 10px;
+      width: 220px;
+      padding: 10px;
+      transition: 0.3s;
+    }
+
+    .one:hover { transform: scale(1.05); }
+
+    .one img {
+      width: 100%;
+      height: 200px;
+      border-radius: 50px;
+      object-fit: cover;
+      border: 3px solid gold;
+    }
+
+    .one h3 { font-size: 16px; margin: 10px 0 5px 0; }
+    .one p { color: green; font-weight: bold; }
+
+    .one button {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .one button:hover { background-color: brown; }
+  </style>
+</head>
+<body>
+  <div class="button">
+    <a href="Login.html"><button class="button1">Login</button></a>
+    <a href="menu.html"><button class="button1">Menu</button></a>
+    <a href="about.html"><button class="button1">About </button></a>
+    <a href="contact.html"><button class="button1">Contact Us</button></a>
+  </div>
+  <section class="hero">
+    <h1 class="hero1">Tasty Corner</h1>
+    <p class="hero2">For over a decade, we ve enabled our customers to discover new tastes, delivered right to their doorstep.</p>
+
+    <img class="food-img burger" src="110a09a9d81f0e5305041c1b507d0f391743058910.avif" alt="Burger">
+    <img class="food-img pizza" src="316495f4ba2a9c9d9aa97fed9fe61cf71743059024.avif" alt="Pizza">
+    <img class="food-img momo" src="b4f62434088b0ddfa9b370991f58ca601743060218.avif" alt="Momo">
+  </section>
+  <section class="stats">
+    <div class="main">
+      <h2 class="main1">3,00,000+</h2>
+      <p class="stats1">Restaurants</p>
+    </div>
+    <div class="main">
+      <h2 class="main1">800+</h2>
+      <p class="stats1">Cities</p>
+    </div>
+    <div class="main">
+      <h2 class="main1">3 Billion+</h2>
+      <p class="stats1">Orders Delivered</p>
+    </div>
+  </section>
+<div class="demo">
+    <div class="one">
+      <img src="99b6ea60dd3e18a49f3b608c2408009a.jpg">
+      <h3>bireyani</h3>
+      <p>180</p>
+    </div>
+    <div class="one">
+      <img src="girl-friend-mandi-restaurant-hitech-city-hyderabad-restaurants-as3qiu2fnh.webp">
+      <h3>mandi</h3>
+      <p>720</p>
+    </div>
+    <div class="one">
+      <img src="images.jpeg">
+      <h3>porotta beef</h3>
+      <p>260</p>
+    </div>
+    <div class="one">
+      <img src="Masala-Dosa-500x500.jpg">
+      <h3>masala dosa</h3>
+      <p>120</p>
+    </div>
+
+    <div class="one">
+      <img src="maxresdefault.jpg">
+      <h3>Idaly</h3>
+      <p>60</p>
+    </div>
+    <div class="one">
+      <img src="Onam-2020.webp">
+      <h3>sadyua</h3>
+      <p>₹210</p>
+    </div>
+    <div class="one">
+      <img src="Puttu_final2-2.jpg">
+      <h3>Puttu</h3
+        ><p>110</p>
+      </div>
+    <div class="one">
+      <img src="Appam_-_அப்பம்.jpg">
+      <h3>Appam</h3>
+      <p>120</p>
+    </div>
+
+  
+    <div class="one">
+      <img src="paniyaram8.webp">
+      <h3>Paniyaram</h3>
+      <p>50</p>
+    </div>
+    <div class="one">
+      <img src="adhirasam-feat.jpg">
+      <h3>Adhirasam</h3>
+      <p>40</p>
+    </div>
+    <div class="one">
+      <img src="images (1).jpeg">
+      <h3>Murukku</h3>
+      <p>20</p>
+    </div>
+    <div class="one">
+      <img src="AR-85469-indian-chapati-bread-DDMFS-4x3-d2692c11f56b4546b35dccd42ace1958.jpg">
+      <h3>Chapati</h3>
+      <p>40</p>
+    </div>
+  </div>
+
+
+</body>
+</html>
